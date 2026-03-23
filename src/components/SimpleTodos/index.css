@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.simple-todos-bg-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.simple-todos-container {
+  width: 70%;
+}
+
+.heading {
+  text-align: center;
+  color: brown;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding: 0;
+}
